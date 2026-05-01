@@ -1,0 +1,5 @@
+radius,tsp_method,order,total_length,segment_types,segment_lengths
+1.0,brute force,"[0, 1, 2, 3, 4, 5, 6]",31.48,"[LSR, RSR, RSR, RSR, RSR, RSR]","[5.58, 4.16, 5.53, 5.06, 5.71, 5.45]"
+2.0,brute force,"[0, 1, 2, 3, 4, 5, 6]",32.51,"[LSR, RSR, RSR, RSR, LSR, LSR]","[5.85, 4.20, 5.70, 5.12, 5.86, 5.78]"
+4.0,brute force,"[0, 3, 4, 6, 2, 5, 1]",70.92,"[LSR, LSR, LSR, RSR, RSR, RSR]","[15.76, 5.32, 13.69, 10.18, 16.10, 9.87]"
+6.0,brute force,"[0, 4, 2, 5, 3, 6, 1]",146.90,"[LRL, LRL, LRL, RSR, LSR, RSR]","[32.46, 29.45, 26.81, 27.32, 24.96, 5.90]"
